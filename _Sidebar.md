@@ -1,5 +1,3 @@
-### Programming Language Tips
-
 Language specific tips
 ----------------------
 
