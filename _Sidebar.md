@@ -16,7 +16,7 @@ Reference
 * [[Environment variables]]
 * [[FAQ]]
 
-Language specific tips
+Language Specific Tips
 ----------------------
 
 * [[Python]]
