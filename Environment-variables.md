@@ -11,6 +11,7 @@ Example:
 
     REMOTE_ADDR=123.123.123.123
 
+[RFC 3875 - section 4.1.8](http://tools.ietf.org/html/rfc3875#section-4.1.8)
 
 
 ## REMOTE_HOST
@@ -22,6 +23,8 @@ Example:
     REMOTE_HOST=somemachine.someisp.com
 
 If the reverse DNS lookup fails, or if `--reverselookup=false` is specified on the `websocketd` command line, this value will fallback to the same value of `REMOTE_ADDR`.
+
+[RFC 3875 - section 4.1.9](http://tools.ietf.org/html/rfc3875#section-4.1.9)
 
 
 
@@ -49,6 +52,8 @@ Example:
 
     SERVER_PROTOCOL=HTTP/1.1
 
+[RFC 3875 - section 4.1.16](http://tools.ietf.org/html/rfc3875#section-4.1.16)
+
 
 
 ## SERVER_NAME
@@ -59,6 +64,7 @@ Example:
 
     SERVER_NAME=www.example.com
 
+[RFC 3875 - section 4.1.14](http://tools.ietf.org/html/rfc3875#section-4.1.14)
 
 
 ## SERVER_PORT
@@ -69,6 +75,7 @@ Example:
 
     SERVER_PORT=8080
 
+[RFC 3875 - section 4.1.15](http://tools.ietf.org/html/rfc3875#section-4.1.15)
 
 
 ## REQUEST_METHOD
@@ -79,21 +86,32 @@ Example:
 
     REQUEST_METHOD=GET
 
+[RFC 3875 - section 4.1.12](http://tools.ietf.org/html/rfc3875#section-4.1.12)
+
 
 
 ## SCRIPT_NAME
 
 TODO
 
+[RFC 3875 - section 4.1.13](http://tools.ietf.org/html/rfc3875#section-4.1.13)
+
+
 
 ## PATH_INFO
 
 TODO
 
+[RFC 3875 - section 4.1.5](http://tools.ietf.org/html/rfc3875#section-4.1.5)
+
+
 
 ## PATH_TRANSLATED
 
 TODO
+
+[RFC 3875 - section 4.1.6](http://tools.ietf.org/html/rfc3875#section-4.1.6)
+
 
 
 ## QUERY_STRING
@@ -103,6 +121,8 @@ Everything after the `?` in the URL.
 Example: If the requested WebSocket URL is `ws://localhost:1234/somedir/myscript.py?name=me&msg=hello%20world`, then:
 
     QUERY_STRING=name=me&msg=hello%20world
+
+[RFC 3875 - section 4.1.7](http://tools.ietf.org/html/rfc3875#section-4.1.7)
 
 
 
@@ -130,6 +150,7 @@ Example:
 
     SERVER_SOFTWARE=websocketd/1.0.0.0
 
+[RFC 3875 - section 4.1.17](http://tools.ietf.org/html/rfc3875#section-4.1.17)
 
 
 ## GATEWAY_INTERFACE
@@ -141,6 +162,9 @@ Future enhancements may change the version.
 Example:
 
     GATEWAY_INTERFACE=websocketd-CGI/0.1
+
+[RFC 3875 - section 4.1.4](http://tools.ietf.org/html/rfc3875#section-4.1.4)
+
 
 
 ***
@@ -154,17 +178,22 @@ for their own authentication.
 
 Not set.
 
+[RFC 3875 - section 4.1.1](http://tools.ietf.org/html/rfc3875#section-4.1.1)
 
 
 ## REMOTE_USER
 
 Not set.
 
+[RFC 3875 - section 4.1.11](http://tools.ietf.org/html/rfc3875#section-4.1.11)
+
 
 
 ## REMOTE_IDENT
 
 Not set.
+
+[RFC 3875 - section 4.1.10](http://tools.ietf.org/html/rfc3875#section-4.1.10)
 
 
 ***
@@ -177,28 +206,15 @@ WebSockets do not allow a HTTP body to be posted as part of the request, so thes
 
 Not set.
 
+[RFC 3875 - section 4.1.3](http://tools.ietf.org/html/rfc3875#section-4.1.3)
+
+
 
 ## CONTENT_LENGTH
 
 Not set.
 
-
-
-***
-# SSL
-
-`websocketd` does not support HTTPS, so these variables are never set.
-
-
-### HTTPS
-
-Not set.
-
-
-
-## SSL_*
-
-Not set.
+[RFC 3875 - section 4.1.2](http://tools.ietf.org/html/rfc3875#section-4.1.2)
 
 
 
@@ -234,6 +250,8 @@ e.g. If the HTTP header `Sec-WebSocket-Version: 13` is present, it shall be made
 using the environment variable `HTTP_SEC_WEBSOCKET_VERSION=13`.
 
 Although all HTTP headers are made available, these are some commonly used WebSocket related headers:
+
+[RFC 3875 - section 4.1.18](http://tools.ietf.org/html/rfc3875#section-4.1.18)
 
 
 
