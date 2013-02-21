@@ -3,16 +3,13 @@
 Language specific tips
 ----------------------
 
-*   [Shell scripts]
-*   [Python]
-*   [Ruby]
-*   [Perl]
-*   [PHP]
-*   [C]
-*   [C++]
-*   [Go]
-*   [Java]
-*   [Clojure]
-*   [Scala]
-*   [Groovy]
+*   [[Shell scripts]]
+*   [[Python]]
+*   [[Ruby]]
+*   [[Perl]]
+*   [[PHP]]
+*   [[C and C++]]
+*   [[Go]]
+*   [[Java and JVM]]
+
 
