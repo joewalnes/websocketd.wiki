@@ -30,3 +30,7 @@ Language Specific Tips
 * [[.NET]]
 * [[UNIX shell scripting]]
 * [[Windows Scripting Host]]
+
+***
+
+The websocketd user guide is a publicly editable wiki. Please contribute!
