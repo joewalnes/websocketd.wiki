@@ -1,5 +1,6 @@
-# Remote connection details
-
+***
+# Remote connection
+Details about the remote WebSocket client.
 
 
 ## REMOTE_ADDR
@@ -35,9 +36,9 @@ Example:
 (Non standard)
 
 
-
-# Request URL details
-
+***
+# Request URL
+Details about the HTTP request URL.
 
 
 ## SERVER_PROTOCOL
@@ -116,9 +117,9 @@ Example: If the requested WebSocket URL is `ws://localhost:1234/somedir/myscript
 (Non standard)
 
 
-
+***
 # Server details
-
+Information about the `websocketd` server.
 
 
 ## SERVER_SOFTWARE
@@ -142,9 +143,8 @@ Example:
     GATEWAY_INTERFACE=websocketd-CGI/0.1
 
 
-
+***
 # Authentication
-
 `websocketd` does not perform any authentication, so these variables are never set. Programs are responsible
 for their own authentication.
 
@@ -167,17 +167,15 @@ Not set.
 Not set.
 
 
-
+***
 # HTTP Body
-
 WebSockets do not allow a HTTP body to be posted as part of the request, so these variables are never set.
 
 
 
 ## CONTENT_TYPE
 
-Nog set.
-
+Not set.
 
 
 ## CONTENT_LENGTH
@@ -186,6 +184,7 @@ Not set.
 
 
 
+***
 # SSL
 
 `websocketd` does not support HTTPS, so these variables are never set.
@@ -203,7 +202,10 @@ Not set.
 
 
 
+***
 # Diagnostics
+Variables that can help understand the system.
+
 
 ## UNIQUE_ID
 
@@ -220,9 +222,8 @@ Example:
 (Non standard)
 
 
-
+***
 # HTTP Headers
-
 Per the CGI specification, all HTTP headers will be set as environment variables. The header name will be transformed:
 
 *   String converted to upper-case
