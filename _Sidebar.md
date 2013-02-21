@@ -1,5 +1,5 @@
-websocketd Manual
-=================
+websocketd User Guide
+=====================
 
 Getting Started
 ---------------
