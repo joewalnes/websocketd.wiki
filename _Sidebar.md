@@ -26,4 +26,7 @@ Language specific tips
 *   [[PHP]]
 *   [[C and C++]]
 *   [[Go]]
+*   [[Node.js]]
 *   [[Java and JVM]]
+*   [[.NET]]
+*   [[Windows Scripting Host]]
