@@ -264,6 +264,9 @@ Example:
     HTTP_ORIGIN=https://github.com/
 
 
+[RFC 6454 - section 4.2](http://tools.ietf.org/html/rfc6454)
+
+
 
 ## HTTP_COOKIE
 
@@ -273,12 +276,5 @@ Example:
 
     HTTP_COOKIE=session=1234; prefs=foo`
 
+[RFC 6265 - section 4.2](https://tools.ietf.org/html/rfc6265#section-4.2)
 
-## HTTP_SEC_WEBSOCKET_PROTOCOL
-
-If a custom protocol(s) are specified when calling the JavaScript WebSocket constructor in the browser, these
-shall be listed here.
-
-Example:
-
-    HTTP_SEC_WEBSOCKET_PROTOCOL=myprotocol, anotherprotocol
