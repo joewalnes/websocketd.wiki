@@ -1,3 +1,16 @@
+WebSocket server programs often need additional data about the connection, beyond just the raw stream of messages - such as remote host, which web-page they're on, URL query parameters, cookies, etc.
+
+To expose these to programs, they are set as environment variables for each request.
+
+The variables conform to the 
+[Common Gateway Interface (CGI) 1.1 Specification](http://tools.ietf.org/html/rfc3875).
+
+You can read these environment variables directly, or use a programming language specific CGI library that can make them easier to work with (e.g. [Perl](http://perldoc.perl.org/CGI.html), [Python](http://docs.python.org/2/library/cgi.html), [Ruby](http://www.ruby-doc.org/stdlib-1.9.3/libdoc/cgi/rdoc/CGI.html)).
+
+
+***
+
+
 ## AUTH_TYPE
 
 Empty. Not supported in WebSockets.
@@ -226,8 +239,8 @@ Per the CGI specification, all HTTP headers will be set as environment variables
 *   Dashes `-` converted to underscores `_`
 *   Prefixed with `HTTP_`
 
-e.g. If the HTTP header `Sec-WebSocket-Version: 13` is present, then:
+Example: If the HTTP header `Sec-WebSocket-Version: 13` is present, then:
 
-   HTTP_SEC_WEBSOCKET_VERSION=13
+    HTTP_SEC_WEBSOCKET_VERSION=13
 
 [RFC 3875 - section 4.1.18](http://tools.ietf.org/html/rfc3875#section-4.1.18)
