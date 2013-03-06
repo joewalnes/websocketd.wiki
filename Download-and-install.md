@@ -9,6 +9,8 @@ To run:
 Downloads
 ---------
 
+Latest release: **0.0.0.2** (2013-03-05)
+
 * **Linux**:
   - [64 bit](http://download.websocketd.com/releases/websocketd/0.0.0.2/linux_amd64/websocketd) 
   - [32 bit](http://download.websocketd.com/releases/websocketd/0.0.0.2/linux_386/websocketd)
