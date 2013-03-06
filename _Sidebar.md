@@ -8,6 +8,7 @@ Getting Started
 * [[Two minute tutorial]]
 * [[Benefits and features]]
 * [[Things you should know]]
+* [[Developer console]]
 
 Reference
 ---------
