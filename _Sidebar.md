@@ -32,6 +32,12 @@ Language Specific Tips
 * [[UNIX shell scripting]]
 * [[Windows Scripting Host]]
 
+Advanced: Internals
+-------------------
+
+* [[Working on the code]]
+* [[Embedding in Go apps]]
+
 ***
 
 The websocketd user guide is a publicly editable wiki. Please contribute!
