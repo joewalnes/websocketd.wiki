@@ -40,4 +40,4 @@ In a web-page:
 
 Ok, got it?
 
-Wanna learn more. Read the slightly more verbose [ten MINUTE tutorial instead](Ten-minute-tutorial).
+Wanna learn more. Read the slightly more verbose [ten MINUTE tutorial](Ten-minute-tutorial) instead.
