@@ -2,7 +2,7 @@ This is a really quick run through of getting a WebSocket application up and run
 
 ## 1. Download and install websocketd
 
-[Instructions here](Download-and-install)
+No time now! [Do it later](Download-and-install)
 
 ## 2. Create a program that outputs data to STDOUT
 
