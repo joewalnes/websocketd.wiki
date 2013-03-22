@@ -71,7 +71,7 @@ See that `--devconsole` flag? That enables a console built into `websocketd` to 
 
 Point your browser to `http://localhost:8080/`, and you'll see the console. Press the checkbox to connect.
 
-IMAGE
+[[console-count.png]]
 
 ## Building a web-page that connects to the WebSocket
 
@@ -127,4 +127,5 @@ __count.html__:
 Open this page in your web-browser. It will even work if you open it directly
 from disk using a `file://` URL.
 
-IMAGE
+[[example-count.png]]
+
