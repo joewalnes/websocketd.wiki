@@ -5,6 +5,7 @@ Getting Started
 ---------------
 
 * [[Download and install]]
+* [[Ten second tutorial]]
 * [[Ten minute tutorial]]
 * [[Benefits and features]]
 * [[Things you should know]]
