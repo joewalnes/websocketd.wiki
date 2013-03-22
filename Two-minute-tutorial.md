@@ -11,7 +11,7 @@ Let's go!
 
 ## Understanding the basics
 
-A WebSocket endpoint is a program that you expose over a WebSocket URL (e.g. ws://someserver/my-program). Everytime a browser connects to that URL, the websocketd server will start a new instance of your process. When the browser disconnects, the process will be stopped.
+A WebSocket endpoint is a program that you expose over a WebSocket URL (e.g. `ws://someserver/my-program`). Everytime a browser connects to that URL, the websocketd server will start a new instance of your process. When the browser disconnects, the process will be stopped.
 
 If there are 10 browser connected to your server, there will be 10 independent instances of your program running. `websocketd` takes care of listening for WebSocket connections and starting/stopping your program processes.
 
