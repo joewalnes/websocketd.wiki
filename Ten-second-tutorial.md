@@ -2,7 +2,7 @@ This is a really quick run through of getting a WebSocket application up and run
 
 ## 1. Download and install websocketd
 
-No time now! [Do it later](Download-and-install)
+No time now! [Do it later](Download-and-install).
 
 ## 2. Create a program that outputs data to STDOUT
 
@@ -40,4 +40,4 @@ In a web-page:
 
 Ok, got it?
 
-Wanna learn more. Read the slightly more verbose [ten MINUTE tutorial](Ten-minute-tutorial) instead.
+Wanna learn more? Read the slightly more verbose [ten MINUTE tutorial](Ten-minute-tutorial) instead.
