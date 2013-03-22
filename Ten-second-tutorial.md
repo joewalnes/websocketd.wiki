@@ -30,7 +30,7 @@ Make it executable:
 
 In a web-page:
 
-   <script>
+   <[script>
      var ws = new WebSocket('ws://localhost:8080/');
 
       ws.onmessage = function(event) {
