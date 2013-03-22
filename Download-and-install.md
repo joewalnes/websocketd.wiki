@@ -20,3 +20,10 @@ Latest release: **0.0.0.4** (2013-03-15)
 * **Windows**:
   - [64 bit](http://download.websocketd.com/releases/websocketd/0.0.0.4/windows_amd64/websocketd.exe) 
   - [32 bit](http://download.websocketd.com/releases/websocketd/0.0.0.4/windows_386/websocketd.exe)
+
+Run
+---
+
+    websocketd --help
+
+Now follow the [two minute tutorial](Two-minute-tutorial).
