@@ -19,7 +19,7 @@ If your process needs to send a WebSocket message it should print the message co
 
 As you'd expect, if the browser sends a WebSocket message, `websocketd` will send it to STDIN of your process, followed by a new line.
 
-# A simple endpoint
+## A simple endpoint
 
 This simple shell script will count from 1 to 10 and then terminate, pausing for 1 second between each count.
 
