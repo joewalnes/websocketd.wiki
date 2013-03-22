@@ -35,3 +35,9 @@ In a web-page:
     ws.onmessage = function(event) {
       console.log('Count is: ' + event.data);
     };
+
+## Done
+
+Ok, got it?
+
+Wanna learn more. Read the slightly more verbose [ten MINUTE tutorial instead](Ten-minute-tutorial).
