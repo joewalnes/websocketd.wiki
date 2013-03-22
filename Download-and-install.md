@@ -26,4 +26,4 @@ Run
 
     websocketd --help
 
-Now follow the [two minute tutorial](Two-minute-tutorial).
+Now follow the [ten minute tutorial](Ten-minute-tutorial).

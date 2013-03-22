@@ -5,7 +5,7 @@ Getting Started
 ---------------
 
 * [[Download and install]]
-* [[Two minute tutorial]]
+* [[Ten minute tutorial]]
 * [[Benefits and features]]
 * [[Things you should know]]
 * [[Developer console]]
