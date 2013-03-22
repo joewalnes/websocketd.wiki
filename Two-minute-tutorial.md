@@ -3,6 +3,8 @@ This is a quick tutorial to get started with `websocketd`. By the end of it, you
 *   an endpoint that slowly counts to 10 on the server
 *   a web-page that displays the current count from the server
 
+This tutorial assumes you're familiar with the basics of web development (HTML, JavaScript) and the concept of [WebSockets](http://www.html5rocks.com/en/tutorials/websockets/basics/).
+
 Remember, `websocketd` allows WebSocket end points to be written in virtually any programming language. In this tutorial, we're going to use a shell script written in bash to keep things simple.
 
 Before you get started, make sure you have [downloaded and installed](Download-and-install) `websocket`.
@@ -71,32 +73,58 @@ Point your browser to `http://localhost:8080/`, and you'll see the console. Pres
 
 IMAGE
 
-## Building a web-page
+## Building a web-page that connects to the WebSocket
 
 Finally, let's create a web-page that to test it.
+
+In JavaScript, you can connect to a WebSocket like this:
+
+    var ws = new WebSocket('ws://localhost:8080/');
+    ws.onopen    = function() { ... do something on connect ... };
+    ws.onclose   = function() { ... do something on disconnect ... };
+    ws.onmessage = function(event) { ... do something with event.data ... };
+
+Here is an example that ties it all together:
+*   Open a WebSocket connection
+*   Display the current count from the server
+*   Indicate connection status by changing the background color
 
 __count.html__:
 
     <!DOCTYPE html>
-    <pre id="log"></pre>
-    <script>
-      // helper function: log message to screen
-      function log(msg) {
-        document.getElementById('log').innerText += msg + '\n';
-      }
-
-      // setup websocket with callbacks
-      var ws = new WebSocket('ws://localhost:8080/');
-      ws.onopen = function() {
-        log('CONNECT');
-      };
-      ws.onclose = function() {
-        log('DISCONNECT');
-      };
-      ws.onmessage = function(event) {
-        log('MESSAGE: ' + event.data);
-      };
-    </script>
+    <html>
+      <head>
+        <title>websocketd count example</title>
+        <style>
+          #count {
+            font: bold 150px arial;
+            margin: auto;
+            padding: 10px;
+            text-align: center;
+          }
+        </style>
+      </head>
+      <body>
+    
+        <div id="count"></div>
+    
+        <script>
+          var ws = new WebSocket('ws://localhost:8080/');
+          ws.onopen = function() {
+            document.body.style.backgroundColor = '#cfc';
+          };
+          ws.onclose = function() {
+            document.body.style.backgroundColor = null;
+          };
+          ws.onmessage = function(event) {
+            document.getElementById('count').innerText = event.data;
+          };
+        </script>
+    
+      </body>
+    </html>
 
 Open this page in your web-browser. It will even work if you open it directly
 from disk using a `file://` URL.
+
+IMAGE
