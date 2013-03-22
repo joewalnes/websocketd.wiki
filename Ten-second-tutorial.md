@@ -30,10 +30,12 @@ Make it executable:
 
 In a web-page:
 
-   &lt;script>
+    &lt;script&gt;
+
      var ws = new WebSocket('ws://localhost:8080/');
 
       ws.onmessage = function(event) {
         console.log('Count is: ' + event.data);
       };
-   </script>
+
+    &lt;/script&gt;
