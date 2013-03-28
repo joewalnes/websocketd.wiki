@@ -9,17 +9,17 @@ To run:
 Downloads
 ---------
 
-Latest release: **0.0.0.6** (2013-03-28)
+Latest release: **0.0.0.8** (2013-03-28)
 
 * **Linux**:
-  - [64 bit](http://download.websocketd.com/releases/websocketd/0.0.0.6/linux_amd64/websocketd) 
-  - [32 bit](http://download.websocketd.com/releases/websocketd/0.0.0.6/linux_386/websocketd)
-  - [ARM](http://download.websocketd.com/releases/websocketd/0.0.0.6/linux_arm/websocketd)
+  - [64 bit](http://download.websocketd.com/releases/websocketd/0.0.0.8/linux_amd64/websocketd) 
+  - [32 bit](http://download.websocketd.com/releases/websocketd/0.0.0.8/linux_386/websocketd)
+  - [ARM](http://download.websocketd.com/releases/websocketd/0.0.0.8/linux_arm/websocketd)
 * **OS X**: 
-  - [64 bit](http://download.websocketd.com/releases/websocketd/0.0.0.6/darwin_amd64/websocketd)
+  - [64 bit](http://download.websocketd.com/releases/websocketd/0.0.0.8/darwin_amd64/websocketd)
 * **Windows**:
-  - [64 bit](http://download.websocketd.com/releases/websocketd/0.0.0.6/windows_amd64/websocketd.exe) 
-  - [32 bit](http://download.websocketd.com/releases/websocketd/0.0.0.6/windows_386/websocketd.exe)
+  - [64 bit](http://download.websocketd.com/releases/websocketd/0.0.0.8/windows_amd64/websocketd.exe) 
+  - [32 bit](http://download.websocketd.com/releases/websocketd/0.0.0.8/windows_386/websocketd.exe)
 
 Run
 ---
