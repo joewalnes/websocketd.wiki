@@ -9,7 +9,7 @@ This tutorial assumes you're familiar with the basics of web development (HTML, 
 
 Remember, `websocketd` allows WebSocket end points to be written in virtually any programming language. In this tutorial, we're going to use a shell script written in bash to keep things simple.
 
-Before you get started, make sure you have [downloaded and installed](Download-and-install) `websocket`.
+Before you get started, make sure you have [downloaded and installed](Download-and-install) `websocketd`.
 
 Let's go!
 
