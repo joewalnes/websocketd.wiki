@@ -1,5 +1,4 @@
-websocketd User Guide
-=====================
+*websocketd User Guide*
 
 **Getting Started**
 
