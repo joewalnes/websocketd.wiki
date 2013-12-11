@@ -1,4 +1,4 @@
-**Getting Started**
+**Getting Started with websocketd**
 
 * [[Download and install]]
 * [[Ten second tutorial]]
