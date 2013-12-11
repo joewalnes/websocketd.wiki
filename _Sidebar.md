@@ -1,5 +1,3 @@
-`websocketd User Guide`
-
 **Getting Started**
 
 * [[Download and install]]
