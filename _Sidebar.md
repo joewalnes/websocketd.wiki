@@ -1,8 +1,7 @@
 websocketd User Guide
 =====================
 
-Getting Started
----------------
+**Getting Started**
 
 * [[Download and install]]
 * [[Ten second tutorial]]
@@ -11,15 +10,13 @@ Getting Started
 * [[Things you should know]]
 * [[Developer console]]
 
-Reference
----------
+**Reference**
 
 * [[Command line options]]
 * [[Environment variables]]
 * [[FAQ]]
 
-Language Specific Tips
-----------------------
+**Language Specific Tips**
 
 * [[Python]]
 * [[Ruby]]
@@ -33,8 +30,7 @@ Language Specific Tips
 * [[UNIX shell scripting]]
 * [[Windows Scripting Host]]
 
-Advanced: Internals
--------------------
+**Advanced: Internals**
 
 * [[Working on the code]]
 * [[Embedding in Go apps]]
