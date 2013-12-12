@@ -39,3 +39,5 @@ Here is an example:
             os.Exit(1)
         }
     }
+
+Make sure you run `go get` to fetch the dependency.
