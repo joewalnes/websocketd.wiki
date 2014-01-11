@@ -8,15 +8,21 @@ Building Websocketd
 
 Make sure you have set your `$GOPATH` to somewhere, e.g: `$HOME/gocode`:
 
-    $ mkdir -p $GOPATH/src/github.com/joewalnes
-    $ cd $GOPATH/src/github.com/joewalnes
-    $ git clone https://github.com/joewalnes/websocketd
-    $ cd websocketd
+```bash
+$ mkdir -p $GOPATH/src/github.com/joewalnes
+$ cd $GOPATH/src/github.com/joewalnes
+$ git clone https://github.com/joewalnes/websocketd
+$ cd websocketd
+```
 
 Build:
 
-    $ make
+```bash
+$ make
+```
 
 Run:
 
-    $ ./websocketd
+```bash
+$ ./websocketd
+```
