@@ -10,31 +10,39 @@ We'll use bash. But you can use anything.
 
 __count.sh__:
 
-    #!/bin/bash
+```bash
+#!/bin/bash
 
-    # Count from 1 to 10, pausing for a second between each iteration.
-    for COUNT in $(seq 1 10); do
-      echo $COUNT
-      sleep 1
-    done
+# Count from 1 to 10, pausing for a second between each iteration.
+for COUNT in $(seq 1 10); do
+  echo $COUNT
+  sleep 1
+done
+```
 
 Make it executable:
 
-    $ chmod +x ./count.sh
+```bash
+$ chmod +x ./count.sh
+```
 
 ## 3. Start the websocketd server
 
-    $ websocketd --port=8080 ./count.sh
+```bash
+$ websocketd --port=8080 ./count.sh
+```
 
 ## 4. Use JavaScript to connect to your WebSocket
 
 In a web-page:
 
-    var ws = new WebSocket('ws://localhost:8080/');
+```javascript
+var ws = new WebSocket('ws://localhost:8080/');
     
-    ws.onmessage = function(event) {
-      console.log('Count is: ' + event.data);
-    };
+ws.onmessage = function(event) {
+  console.log('Count is: ' + event.data);
+};
+```
 
 ## Done
 
