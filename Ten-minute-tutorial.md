@@ -29,35 +29,41 @@ This simple shell script will count from 1 to 10 and then terminate, pausing for
 
 __count.sh__:
 
-    #!/bin/bash
-    for COUNT in $(seq 1 10); do
-      echo $COUNT
-      sleep 1
-    done
+```bash
+#!/bin/bash
+for COUNT in $(seq 1 10); do
+  echo $COUNT
+  sleep 1
+done
+```
 
 > Don't like bash? The [examples](https://github.com/joewalnes/websocketd/tree/master/examples) directory contains the same program in [Python](https://raw.github.com/joewalnes/websocketd/master/examples/python/count.py), [Ruby](https://raw.github.com/joewalnes/websocketd/master/examples/ruby/count.rb), [Perl](https://raw.github.com/joewalnes/websocketd/master/examples/perl/count.pl) and [PHP](https://raw.github.com/joewalnes/websocketd/master/examples/php/count.php). If you're on Windows, there's also [JScript](https://raw.github.com/joewalnes/websocketd/master/examples/windows-jscript/count.js) and
 [VBScript](https://raw.github.com/joewalnes/websocketd/master/examples/windows-vbscript/count.vbs).
 
 Before turning it into a WebSocket server, let's test it from the command line. The beauty of `websocketd` is servers work equally well on the command line as they do in the server - with no modifications required.
 
-    $ chmod +x count.sh
-    $ ./count.sh
-    1
-    2
-    3
-    4
-    5
-    6
-    7
-    8
-    9
-    10
+```bash
+$ chmod +x count.sh
+$ ./count.sh
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+```
 
 ## Starting the WebSocket server
 
 Now we have our program, it's time to turn it into a server. We start `websocketd`:
 
-    $ websocketd --port=8080 --devconsole ./count.sh
+```bash
+$ websocketd --port=8080 --devconsole ./count.sh
+```
 
 The parameters we supplied are:
 
@@ -81,10 +87,12 @@ Finally, let's create a web-page that to test it.
 
 In JavaScript, you can connect to a WebSocket like this:
 
-    var ws = new WebSocket('ws://localhost:8080/');
-    ws.onopen    = function() { ... do something on connect ... };
-    ws.onclose   = function() { ... do something on disconnect ... };
-    ws.onmessage = function(event) { ... do something with event.data ... };
+```javascript
+var ws = new WebSocket('ws://localhost:8080/');
+ws.onopen    = function() { ... do something on connect ... };
+ws.onclose   = function() { ... do something on disconnect ... };
+ws.onmessage = function(event) { ... do something with event.data ... };
+```
 
 Here is an example that ties it all together:
 *   Open a WebSocket connection
@@ -93,38 +101,40 @@ Here is an example that ties it all together:
 
 __count.html__:
 
-    <!DOCTYPE html>
-    <html>
-      <head>
-        <title>websocketd count example</title>
-        <style>
-          #count {
-            font: bold 150px arial;
-            margin: auto;
-            padding: 10px;
-            text-align: center;
-          }
-        </style>
-      </head>
-      <body>
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>websocketd count example</title>
+    <style>
+      #count {
+      font: bold 150px arial;
+      margin: auto;
+      padding: 10px;
+      text-align: center;
+      }
+    </style>
+  </head>
+  <body>
     
-        <div id="count"></div>
+    <div id="count"></div>
     
-        <script>
-          var ws = new WebSocket('ws://localhost:8080/');
-          ws.onopen = function() {
-            document.body.style.backgroundColor = '#cfc';
-          };
-          ws.onclose = function() {
-            document.body.style.backgroundColor = null;
-          };
-          ws.onmessage = function(event) {
-            document.getElementById('count').innerText = event.data;
-          };
-        </script>
+    <script>
+      var ws = new WebSocket('ws://localhost:8080/');
+      ws.onopen = function() {
+      document.body.style.backgroundColor = '#cfc';
+      };
+      ws.onclose = function() {
+      document.body.style.backgroundColor = null;
+      };
+      ws.onmessage = function(event) {
+      document.getElementById('count').innerText = event.data;
+      };
+    </script>
     
-      </body>
-    </html>
+  </body>
+</html>
+```
 
 Open this page in your web-browser. It will even work if you open it directly
 from disk using a `file://` URL.
