@@ -7,8 +7,8 @@ Tested on...
 `Chromium v32.0.1700.107, Ubuntu 13.10, JavaScript V8 3.22.24.17`
 
 ###Firefox
-But server messages do not show on web browser client Firefox v27 in Ubuntu using JavaScript alone.
-All you will receive is blank messages or no messages at all from websocketd in a Firefox browser.
+**onmessage** does not make it to javascript in web browser client Firefox v27 in Ubuntu 13.10.
+All you will receive is blank messages from javascript in a Firefox browser. The onmessage recieves something in the --devconsole but only a blank line is shown. Javascript recieves nothing in the html file.
 
 Your web page must use **JQuery** (tested with **JQuery v1.10.2**) with **Firefox v27+**. otherwise you will receive blank/no messages from websocketd
 
