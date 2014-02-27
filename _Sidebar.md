@@ -5,6 +5,7 @@
 * [[Ten minute tutorial]]
 * [[Benefits and features]]
 * [[Things you should know]]
+* [[Raspberry Pi]]
 * [[Developer console]]
 
 **Reference**
