@@ -12,7 +12,7 @@ All you will receive is blank messages from javascript in a Firefox browser. The
 
 Your web page must use **JQuery** (tested with **JQuery v1.10.2**) with **Firefox v27+**. otherwise you will receive blank/no messages from websocketd
 
-###Files Modified
+####Files Modified
 **count.sh** - NO CHANGES (same as example provided in Ten Minute Tutorial).
 
 **count.html** CHANGES MADE (adjustments from Ten Minute Tutorial version)
