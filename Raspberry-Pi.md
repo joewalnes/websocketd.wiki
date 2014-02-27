@@ -1,4 +1,4 @@
-Websocketd server works well on Raspberry Pi (Model B).
+Websocketd ARM server works well on Raspberry Pi (Model B).
 
 ###Chrome
 Does not need JQuery. Works with javascript alone.
