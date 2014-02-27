@@ -21,11 +21,10 @@ Your web page must use **JQuery** (tested with **JQuery v1.10.2**) with **Firefo
 
 `<script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>`
 
-2. Comment line 26
+2. Comment Out Javscript, add JQuery.
 
-`document.getElementById('count').innerText = event.data;`
-
-Add to line 27
+`// document.getElementById('count').innerText = event.data;`
 `$('#count').html(event.data);`
 
-P.S. this is just what I was looking for. Lightweight on Raspberry Pi, NGnix, PHP5-FPM. I Hope this helps someone.
+P.S. This is just what I was looking for, Thanks Joe. Lightweight on Raspberry Pi, NGnix, PHP5-FPM.
+I Hope this helps someone.
