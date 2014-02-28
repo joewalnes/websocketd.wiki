@@ -16,7 +16,7 @@ There are four(4) parts to this working model with websocketd. Let the Manager.s
 if [ $# -gt 0 ]; then
     echo $1
 else
-    echo "Hello"
+    echo "Hello, Who are you?"
 fi
 exit
 ```
