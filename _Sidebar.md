@@ -21,6 +21,7 @@
 * [[Perl]]
 * [[PHP]]
 * [[C and C++]]
+* [[Bash]]
 * [[Go]]
 * [[Node.js]]
 * [[Java and JVM]]
