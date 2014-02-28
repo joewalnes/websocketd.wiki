@@ -85,8 +85,8 @@ exit
 ##websocket.html
 
 Im using JQuery here cause Firefox can't interpret javascript onmessage replies from websocketd.
-
-```
+___websocket.html__
+```html
 <!DOCTYPE html>
 <html>
   <head>
