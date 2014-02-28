@@ -90,9 +90,8 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
 <!DOCTYPE html>
 <html>
   <head>
-    <!-- <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script> -->
     <script src="http://code.jquery.com/jquery-1.11.0.min.js"></script>
-    <title>websocketd count example</title>
+    <title>Websocketd With Bash</title>
     <style>
       #wsresults {
           font-size: 15px;
@@ -106,7 +105,7 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
   <body>
 
     <div id="wsresults"></div>
-    <div><a href="javascript: void(0);" id="1">echo 'Michael Was here'</a></div>
+    <div><a href="javascript: void(0);" id="1">echo 'Michael was here'</a></div>
     <div><a href="javascript: void(0);" id="2">echo</a></div>
     <div><a href="javascript: void(0);" id="3">count to 10</a></div>
     <div><a href="javascript: void(0);" id="4">count to Michael</a></div>
@@ -127,8 +126,6 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
     };
     ws.onmessage = function(event) {
         $('#wsresults').html(event.data);
-        //alert(event.data);
-        //document.getElementById('count').innerText = event.data;
     };
 
 
@@ -136,11 +133,11 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
 
         $('#1').on('click', function(e){
             if (ws) {
-	            try {
-		            ws.send("echo 'Michael was here.'");
-	            } catch (ex) {
-		            alert('Cannot send: '+ex);
-	            }
+                try {
+                    ws.send("echo 'Michael was here.'");
+                } catch (ex) {
+                    alert('Cannot send: '+ex);
+                }
             }
         });
         $('#2').on('click', function(e){
