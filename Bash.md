@@ -22,7 +22,8 @@ exit
 ```
 
 ##count2.sh
-`#!/bin/bash
+```
+#!/bin/bash
 #This is a modified version of the count.sh script in the ten minute tutorial
 C=$1
 if [ "$C" -eq "$C" ] 2>/dev/null; then
@@ -34,10 +35,12 @@ if [ "$C" -eq "$C" ] 2>/dev/null; then
 else
     echo "Sorry, I can't count to $C"
 fi
-exit`
+exit
+```
 
 ##manager.sh
-`#!/bin/bash
+```
+#!/bin/bash
 #This script is a simple manager for all the other bash scripts.
 #This way you only need one running websocketd process.
 while read C
@@ -63,12 +66,15 @@ do
         echo "I don't understand: $C"
     fi
 done
-
-exit`
+exit
+```
 
 ##websocket.html
+
 Im using JQuery here cause Firefox can't interpret javascript onmessage replies from websocketd.
-`<!DOCTYPE html>
+
+```
+<!DOCTYPE html>
 <html>
   <head>
     <!-- <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script> -->
@@ -87,15 +93,15 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
   <body>
 
     <div id="wsresults"></div>
-    <div><a href="javascript: void(0);" id="1">echo.sh 'Michael Was here'</a></div>
-    <div><a href="javascript: void(0);" id="2">echo.sh</a></div>
-    <div><a href="javascript: void(0);" id="3">count2.sh 10</a></div>
-    <div><a href="javascript: void(0);" id="4">count2.sh Michael</a></div>
+    <div><a href="javascript: void(0);" id="1">echo 'Michael Was here'</a></div>
+    <div><a href="javascript: void(0);" id="2">echo</a></div>
+    <div><a href="javascript: void(0);" id="3">count to 10</a></div>
+    <div><a href="javascript: void(0);" id="4">count to Michael</a></div>
 
     <script>
     //https://github.com/joewalnes/websocketd
     //https://github.com/joewalnes/websocketd/wiki/Websocketd-on-Raspberry-Pi
-    var ws = new WebSocket('ws://192.168.1.108:8080/');
+    var ws = new WebSocket('ws://localhost:8080/');
 
     ws.onopen = function() {
         document.body.style.backgroundColor = '#cfc';
@@ -155,4 +161,15 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
    </script>
 
   </body>
-</html>`
+</html>
+```
+
+##Start websocketd
+
+```
+$ ./websocketd --port=8080 ./manager.sh
+```
+##HTML
+
+Url: **http://localhost:8080**
+Click a Link and test!
