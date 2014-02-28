@@ -9,7 +9,7 @@ There are four(4) parts to this working model with websocketd. Let the Manager.s
 4. websocket.html
 
 ##echo.sh
-```
+```bash
 #!/bin/bash
 #This script just echos a string or hello
 
@@ -22,7 +22,7 @@ exit
 ```
 
 ##count2.sh
-```
+```bash
 #!/bin/bash
 #This is a modified version of the count.sh script in the ten minute tutorial
 C=$1
@@ -39,7 +39,7 @@ exit
 ```
 
 ##wsmanager.sh
-```
+```bash
 #!/bin/bash
 #This script is a simple manager for all the other bash scripts.
 #This way you only need one running websocketd process.
@@ -85,7 +85,7 @@ exit
 ##websocket.html
 
 Im using JQuery here cause Firefox can't interpret javascript onmessage replies from websocketd.
-___websocket.html__
+
 ```html
 <!DOCTYPE html>
 <html>
