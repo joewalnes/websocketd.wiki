@@ -105,10 +105,10 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
   <body>
 
     <div id="wsresults"></div>
-    <div><a href="javascript: void(0);" id="1">echo 'Michael was here'</a></div>
+    <div><a href="javascript: void(0);" id="1">echo 'JoeWalnes was here'</a></div>
     <div><a href="javascript: void(0);" id="2">echo</a></div>
     <div><a href="javascript: void(0);" id="3">count to 10</a></div>
-    <div><a href="javascript: void(0);" id="4">count to Michael</a></div>
+    <div><a href="javascript: void(0);" id="4">count to Joe</a></div>
 
     <script>
     //https://github.com/joewalnes/websocketd
@@ -134,7 +134,7 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
         $('#1').on('click', function(e){
             if (ws) {
                 try {
-                    ws.send("echo 'Michael was here.'");
+                    ws.send("echo 'JoeWalnes was here.'");
                 } catch (ex) {
                     alert('Cannot send: '+ex);
                 }
@@ -161,7 +161,7 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
         $('#4').on('click', function(e){
             if (ws) {
                 try {
-                        ws.send("count 'Michael'");
+                        ws.send("count 'Joe'");
                 } catch (ex) {
                         alert('Cannot send: '+ex);
                 }
