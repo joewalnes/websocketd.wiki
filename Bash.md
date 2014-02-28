@@ -47,24 +47,37 @@ while read C
 do
     cdir=`pwd`
     script=''
+    first=''
+    args=''
 
-    # read the first arg to determine what script to run
-    IFS=' ' read -a part <<< "$C"
-    #remove the first part of the string, leave all the rest as args to pass to script
-    args=${C#${part[0]} }
+    # does $C have arguments?
+    spcs=`echo $C | grep \  | wc -l`
+    if [ $spcs -eq 0 ]; then
+        first=$C
+    else
+        # read the first arg to determine what script to run
+        IFS=' ' read -a part <<< "$C"
 
-    if [ "${part[0]}" == "echo" ]; then
+        first=${part[0]}
+        #remove the first part of the string, leave all the rest as args to pass to script
+        args=${C#${part[0]} }
+    fi
+
+    # which script to run?
+    if [ "$first" == "echo" ]; then
         script='echo.sh'
 
-    elif [ "${part[0]}" == "count" ]; then
+    elif [ "$first" == "count" ]; then
         script='count2.sh'
     fi
 
     if [ ! -z $script ]; then
+        #echo $cdir/$script $args
         eval $cdir/$script $args
     else
         echo "I don't understand: $C"
     fi
+
 done
 exit
 ```
