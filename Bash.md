@@ -5,7 +5,7 @@ There are four(4) parts to this working model with websocketd. Let the Manager.s
  
 1. echo.sh
 2. count2.sh
-3. manager.sh
+3. wsmanager.sh
 4. websocket.html
 
 ##echo.sh
@@ -38,7 +38,7 @@ fi
 exit
 ```
 
-##manager.sh
+##wsmanager.sh
 ```
 #!/bin/bash
 #This script is a simple manager for all the other bash scripts.
@@ -177,7 +177,7 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
 ##Start websocketd
 
 ```
-$ ./websocketd --port=8080 ./manager.sh
+$ ./websocketd --port=8080 ./wsmanager.sh
 ```
 ##HTML
 
