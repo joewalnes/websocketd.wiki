@@ -1,6 +1,6 @@
 Before continuing please read the Ten Minute Turtorial
 
-#Bash
+##Setup
 There are four(4) parts to this working model with websocketd. Let the Manager.sh manage all your bash scripts when you need them.
  
 1. echo.sh
@@ -9,7 +9,8 @@ There are four(4) parts to this working model with websocketd. Let the Manager.s
 4. websocket.html
 
 ##echo.sh
-`#!/bin/bash
+```
+#!/bin/bash
 #This script just echos a string or hello
 
 if [ $# -gt 0 ]; then
@@ -17,7 +18,8 @@ if [ $# -gt 0 ]; then
 else
     echo "Hello"
 fi
-exit`
+exit
+```
 
 ##count2.sh
 `#!/bin/bash
