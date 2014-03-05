@@ -65,7 +65,7 @@ $ make
 ./go get ./go-workspace/src/github.com/joewalnes/websocketd
 ./go fmt github.com/joewalnes/websocketd/libwebsocketd github.com/joewalnes/websocketd
 ./go build
-$
+$ ./websocketd
 ```
 
 Thnks for your hard work Joe and Alex Sergeyev!
