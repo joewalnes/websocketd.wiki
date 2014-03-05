@@ -5,7 +5,7 @@ Make sure to install the required packages for Go to compile properly on your Ra
 $ sudo apt-get install -y mercurial gcc libc6-dev
 ```
 
-Split your memory on the RPi to its lowest value in raspi-config. (16M)
+Split your memory on the RPi to its lowest value in raspi-config. (16M). I didn't create a swap file as stated by Dave Chenney through his install of Go. But then again I am running a headless Raspberry Pi with minimal services.
 
 ###Install Go
 
