@@ -59,7 +59,7 @@ GO_DOWNLOAD_URL=http://dave.cheney.net/paste/go$(GO_VERSION).tar.gz
 
 ###Make
 
-No go ahead and build websocketd
+Now go ahead and build websocketd
 ```bash
 $ make
 ./go get ./go-workspace/src/github.com/joewalnes/websocketd
