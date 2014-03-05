@@ -32,6 +32,7 @@
 **Advanced: Internals**
 
 * [[Working on the code]]
+* [[Build on Raspberry Pi]]
 * [[Embedding in Go apps]]
 
 ***
