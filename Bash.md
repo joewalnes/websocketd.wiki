@@ -1,14 +1,16 @@
-Before continuing please read the Ten Minute Turtorial
+### _Before continuing, make sure you've read the [Ten Minute Tutorial](https://github.com/joewalnes/websocketd/wiki/Ten-minute-tutorial)!_
 
-##Setup
-There are four(4) parts to this working model with websocketd. Let the Manager.sh manage all your bash scripts when you need them.
+# Setup
+
+There are four parts to working with this model in `websocketd`. Let `Manager.sh` manage all your bash scripts when you need them.
  
 1. echo.sh
 2. count2.sh
 3. wsmanager.sh
 4. websocket.html
 
-##echo.sh
+## 1. echo.sh
+
 ```bash
 #!/bin/bash
 #This script just echos a string or hello
@@ -21,7 +23,7 @@ fi
 exit
 ```
 
-##count2.sh
+## 2. count2.sh
 ```bash
 #!/bin/bash
 #This is a modified version of the count.sh script in the ten minute tutorial
@@ -38,7 +40,7 @@ fi
 exit
 ```
 
-##wsmanager.sh
+## 3. wsmanager.sh
 ```bash
 #!/bin/bash
 #This script is a simple manager for all the other bash scripts.
@@ -82,7 +84,7 @@ done
 exit
 ```
 
-##websocket.html
+## 4. websocket.html
 
 Im using JQuery here cause Firefox can't interpret javascript onmessage replies from websocketd.
 
@@ -174,12 +176,11 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
 </html>
 ```
 
-##Start websocketd
-
-```
+## Starting websocketd
+Run `websocketd` through command line
+```bash
 $ ./websocketd --port=8080 ./wsmanager.sh
 ```
-##HTML
 
-Url: **http://localhost:8080**
-Click a Link and test!
+## Testing
+[Visit http://localhost:8080 in your browser](http://localhost:8080) **http://localhost:8080**
