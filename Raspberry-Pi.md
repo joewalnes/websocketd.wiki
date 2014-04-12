@@ -1,4 +1,5 @@
 # Building
+##Building
 ##Prerequisites
 
 Make sure to install the required packages for Go to compile properly on your Raspberry Pi.
@@ -50,7 +51,7 @@ Edit the Makefile in the websocketd source dir to your own go version beacuse by
 
 **Makefile**
 ```bash
-# Go installation config.
+##Go installation config.
 #GO_VERSION=1.1.2.linux-amd64
 #GO_DOWNLOAD_URL=http://go.googlecode.com/files/go$(GO_VERSION).tar.gz
 
@@ -73,7 +74,6 @@ Thnks for your hard work Joe and Alex Sergeyev!
 
 **NOTE**
 if you have to build it again. Check the [Dave Cheney tarball] (http://dave.cheney.net/unofficial-arm-tarballs) for the correct version.
-
 
 # Running
 Websocketd ARM server works well on Raspberry Pi (Model B).
