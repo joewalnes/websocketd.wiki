@@ -183,4 +183,4 @@ $ ./websocketd --port=8080 ./wsmanager.sh
 ```
 
 ## Testing
-[Visit http://localhost:8080 in your browser](http://localhost:8080) **http://localhost:8080**
+[Visit http://localhost:8080 in your browser](http://localhost:8080)
