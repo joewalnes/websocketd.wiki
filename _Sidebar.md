@@ -3,9 +3,6 @@
 * [[Download and install]]
 * [[Ten second tutorial]]
 * [[Ten minute tutorial]]
-* [[Benefits and features]]
-* [[Things you should know]]
-* [[Raspberry Pi]]
 * [[Developer console]]
 
 **Reference**
@@ -14,7 +11,7 @@
 * [[Environment variables]]
 * [[FAQ]]
 
-**Language Specific Tips**
+**Language-Specific and Platform-Specific**
 
 * [[Python]]
 * [[Ruby]]
@@ -28,6 +25,7 @@
 * [[.NET]]
 * [[UNIX shell scripting]]
 * [[Windows Scripting Host]]
+* [[Raspberry Pi]]
 
 **Advanced: Internals**
 
