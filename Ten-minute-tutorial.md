@@ -108,10 +108,10 @@ __count.html__:
     <title>websocketd count example</title>
     <style>
       #count {
-      font: bold 150px arial;
-      margin: auto;
-      padding: 10px;
-      text-align: center;
+        font: bold 150px arial;
+        margin: auto;
+        padding: 10px;
+        text-align: center;
       }
     </style>
   </head>
@@ -122,13 +122,13 @@ __count.html__:
     <script>
       var ws = new WebSocket('ws://localhost:8080/');
       ws.onopen = function() {
-      document.body.style.backgroundColor = '#cfc';
+        document.body.style.backgroundColor = '#cfc';
       };
       ws.onclose = function() {
-      document.body.style.backgroundColor = null;
+        document.body.style.backgroundColor = null;
       };
       ws.onmessage = function(event) {
-      document.getElementById('count').innerText = event.data;
+        document.getElementById('count').innerText = event.data;
       };
     </script>
     
