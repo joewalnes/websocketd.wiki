@@ -27,11 +27,11 @@ Installation instructions:
  2. Make it executable: (`chmod +x websocketd`). (Not required on Windows)
  3. Add it to your PATH.
 
-* **Linux** [64 bit](http://download.websocketd.com/releases/websocketd/0.2.8/linux_amd64/websocketd) 
-[32 bit](http://download.websocketd.com/releases/websocketd/0.2.8/linux_386/websocketd)
+* **Linux** [64 bit](http://download.websocketd.com/releases/websocketd/0.2.8/linux_amd64/websocketd),
+[32 bit](http://download.websocketd.com/releases/websocketd/0.2.8/linux_386/websocketd),
 [ARM](http://download.websocketd.com/releases/websocketd/0.2.8/linux_arm/websocketd)
 * **OS X**: [64 bit](http://download.websocketd.com/releases/websocketd/0.2.8/darwin_amd64/websocketd)
-* **Windows**: [64 bit](http://download.websocketd.com/releases/websocketd/0.2.8/windows_amd64/websocketd.exe)
+* **Windows**: [64 bit](http://download.websocketd.com/releases/websocketd/0.2.8/windows_amd64/websocketd.exe),
 [32 bit](http://download.websocketd.com/releases/websocketd/0.2.8/windows_386/websocketd.exe)
 
 
