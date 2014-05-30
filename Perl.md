@@ -7,3 +7,6 @@ To handle this, you can enable auto-flushing at the beginning of your program:
     use IO::Handle;
     STDOUT->autoflush(1);
 
+And there is also (not recommended) ancient way of doing it:
+
+    $|++;
