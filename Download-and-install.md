@@ -39,8 +39,7 @@ Installation instructions:
 [32 bit](http://download.websocketd.com/releases/websocketd/0.2.8/windows_386/websocketd.exe)
 
 
-Run
----
+## Run
 
     websocketd --help
 
