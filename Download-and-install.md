@@ -7,8 +7,8 @@ Downloads
 Latest release: **0.2.9** (2014-05-29)
 
 1. Download the platform specific archive.
-2. Extract files to folder of your choice or extract executable only.
-3. Add it to your PATH.
+1. Extract files to folder of your choice or extract executable only.
+1. Add it to your PATH.
 
 
 * **Linux**
