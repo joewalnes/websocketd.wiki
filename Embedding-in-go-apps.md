@@ -11,6 +11,8 @@ import (
     "net/http"
 )
 
+const MAXFORKS = 10
+
 func main() {
     // A log scope allows you to customize the logging that websocketd performs. 
     //You can provide your own log scope with a log func.
@@ -28,11 +30,9 @@ func main() {
         DevConsole:     true,
     }
     // Register your route and handler.
+    os.ClearEnv();
     http.HandleFunc("/ws-bin/", func(rw http.ResponseWriter, req *http.Request) {
-        handler := http.StripPrefix("/ws-bin", wsd.HttpWsMuxHandler{
-            Config: config,
-            Log:    logScope,
-        })
+        handler := http.StripPrefix("/ws-bin", wsd.NewWebsocketdServer(config, logScope, MAXFORKS))
         handler.ServeHTTP(rw, req)
     })
     if err := http.ListenAndServe(fmt.Sprintf(":%d", *port), nil); err != nil {
