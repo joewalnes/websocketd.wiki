@@ -1,9 +1,6 @@
-websocketd is distributed as a single executable binary.
-
-
-## Downloads
-
 ### Latest release: **0.2.9** (2014-05-29)
+
+Installation instructions:
 
 1. download the platform specific archive
 1. extract files to folder of your choice or extract executable only
@@ -27,6 +24,8 @@ websocketd is distributed as a single executable binary.
 
 
 ### Previous release: **0.2.8** (2014-01-11)
+
+Installation instructions:
 
 1. Download the platform specific application binary.
 2. Make it executable: (`chmod +x websocketd`). (Not required on Windows)
