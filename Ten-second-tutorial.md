@@ -6,7 +6,7 @@ No time now! [Do it later](Download-and-install).
 
 ## 2. Create a program that outputs data to STDOUT
 
-We'll use bash. But you can use anything any language you like. websocketd has been used to create servers in Python, R, C, C#, AppleScript, PHP, pretty much anything (though I don't recommend JVM based languages).
+We'll use bash. But you can use any language you like. websocketd has been used to create servers in Python, R, C, C#, AppleScript, PHP, pretty much anything (though I don't recommend JVM based languages).
 
 __count.sh__:
 
