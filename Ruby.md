@@ -17,7 +17,7 @@ end
 say 'welcome'
 command = input
 while command != 'exit'
-  say inp
+  say command
 end
 ```
 
