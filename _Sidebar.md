@@ -1,4 +1,4 @@
-**Getting Started with websocketd**
+**Getting Started**
 
 * [[Download and install]]
 * [[Ten second tutorial]]
@@ -11,7 +11,7 @@
 * [[Environment variables]]
 * [[FAQ]]
 
-**Language-Specific and Platform-Specific**
+**Language and Platform Specific**
 
 * [[Python]]
 * [[Ruby]]
@@ -35,4 +35,3 @@
 
 ***
 
-The websocketd user guide is a publicly editable wiki. Please contribute!
