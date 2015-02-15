@@ -1,4 +1,4 @@
-# websocketd wiki
+# The websocketd Wiki
 
 - [Download and install](https://github.com/joewalnes/websocketd/wiki/Download-and-install)
 
