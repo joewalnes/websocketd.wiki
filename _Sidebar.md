@@ -1,18 +1,15 @@
 **Getting Started**
-
 * [[Download and install]]
 * [[Ten second tutorial]]
 * [[Ten minute tutorial]]
 * [[Developer console]]
 
 **Reference**
-
 * [[Command line options]]
 * [[Environment variables]]
 * [[FAQ]]
 
 **Language and Platform Specific**
-
 * [[Python]]
 * [[Ruby]]
 * [[Perl]]
@@ -28,7 +25,6 @@
 * [[Raspberry Pi]]
 
 **Advanced: Internals**
-
 * [[Working on the code]]
 * [[Build on Raspberry Pi]]
 * [[Embedding in Go apps]]
