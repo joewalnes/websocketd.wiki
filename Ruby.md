@@ -15,8 +15,9 @@ def input
 end
 
 say 'welcome'
-command = input
+command = ''
 while command != 'exit'
+  command = input
   say command
 end
 ```
