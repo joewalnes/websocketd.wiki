@@ -22,7 +22,12 @@ while command != 'exit'
 end
 ```
 
-save it as `echo.rb` and make it executable
+save it as `echo.rb` and make it executable:
+
+```bash
+$ chmod +x ./echo.rb
+```
+
 
 # Step 2: Run it!
 
