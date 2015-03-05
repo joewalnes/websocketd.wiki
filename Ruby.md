@@ -22,7 +22,7 @@ while command != 'exit'
 end
 ```
 
-save it as `echo.rb`
+save it as `echo.rb` and make it executable
 
 # Step 2: Run it!
 
