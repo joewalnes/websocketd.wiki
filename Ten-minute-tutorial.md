@@ -62,13 +62,12 @@ $ ./count.sh
 Now we have our program, it's time to turn it into a server. We start `websocketd`:
 
 ```bash
-$ websocketd --port=8080 --staticdir=. --devconsole ./count.sh
+$ websocketd --port=8080 --staticdir=. ./count.sh
 ```
 
 The parameters we supplied are:
 
     --port=8080    Port to listen on.
-    --devconsole   Enable the development console (see below).
     --staticdir=.  Allow websocketd to serve count.html as a static file
     ./count.sh     The program to run when a WebSocket connection is establish.
 
@@ -76,9 +75,11 @@ There is now a WebSocket end point, available at `ws://localhost:8080/`.
 
 ## Testing with the dev console
 
-See that `--devconsole` flag? That enables a console built into `websocketd` to manually interact with the WebSocket endpoints.
+The `--devconsole` flag enables a console built into `websocketd` to manually interact with the WebSocket endpoints.
 
 Point your browser to `http://localhost:8080/`, and you'll see the console. Press the checkbox to connect.
+
+Note you cannot use --devconsole and --staticdir at the same time. The dev console is meant to provide a temporary user interface until you've built your real one.
 
 [[console-count.png]]
 
