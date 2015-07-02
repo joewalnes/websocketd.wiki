@@ -70,7 +70,7 @@ $ make
 $ ./websocketd
 ```
 
-Thnks for your hard work Joe and Alex Sergeyev!
+Thanks for your hard work Joe and Alex Sergeyev!
 
 **NOTE**
 if you have to build it again. Check the [Dave Cheney tarball] (http://dave.cheney.net/unofficial-arm-tarballs) for the correct version.
