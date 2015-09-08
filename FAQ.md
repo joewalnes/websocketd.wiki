@@ -16,3 +16,4 @@ I've tried catching HUP, TERM and INT, and none of them seem to be sent to my pr
 What happens when the browser has network issues, and a 'dirty' disconnect happens
 -------------------------------------------
 I connected to the websocket, and put my phone in airplane mode. The browser detects this immediately and shows an unclean disconnect, but my server program just lingers on. Implementing some last-time-I-received-data scheme would be trivial, but I am wondering if there's some inactivity timeout built-in?
+- and the instant I submitted this last paragraph, I actually did get a timeout. After 17 minutes.
