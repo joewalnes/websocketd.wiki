@@ -9,12 +9,10 @@
 * [[Environment variables]]
 * [[FAQ]]
 
-**Language and Platform Specific**
-* [[Ruby]]
+**Language specific**
 * [[Perl]]
 * [[Bash]]
 * [[Node.js]]
-* [[Raspberry Pi]]
 
 **Advanced: Internals**
 * [[Working on the code]]
