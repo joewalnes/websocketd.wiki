@@ -13,6 +13,7 @@
 * [[Perl]]
 * [[Bash]]
 * [[Node.js]]
+* [[C Input Output Example]]
 
 **Advanced: Internals**
 * [[Working on the code]]
