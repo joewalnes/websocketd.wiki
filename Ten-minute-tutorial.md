@@ -148,3 +148,4 @@ It may not work if you open it directly from disk using a `file://` URL because 
 
 [[example-count.png]]
 
+For an example showing two way communication using c++, take a look at: [[CPP Input Output Example]]
