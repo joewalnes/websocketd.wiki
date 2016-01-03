@@ -1,7 +1,6 @@
 example.cpp
 ```
 #include <stdio.h>
-//#include <unistd.h>
 #include<iostream>
 #include<string>
 #include<thread>
@@ -55,32 +54,38 @@ int main() {
 ```
 
 Compile with:
-`g++ -pthread -std=c++0x example.cpp -o example`
+```
+g++ -pthread -std=c++0x example.cpp -o example
+```
 
 Run with:
-`./websocketd -port=8080 ./example`
+```
+./websocketd -port=8080 ./example
+```
 
 Interact via the following webpage:
-`<!DOCTYPE html>`
-`<html>`
-    `<head>`
-        `<title> </title>`
-        `<script>`
-            `var ws = new WebSocket('ws://192.168.1.147:9090/');`
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> </title>
+        <script>
+            var ws = new WebSocket('ws://192.168.1.147:9090/');
 
-            `ws.onmessage = function(event) {`
-                `document.getElementById('msgBox').innerHTML = event.data;`
-            `}`
+            ws.onmessage = function(event) {
+                document.getElementById('msgBox').innerHTML = event.data;
+            }
             
-            `function send()`
-            `{`
-                `ws.send(document.getElementById('outMsg').value);`
-            `}`
-        `</script>`
-    `</head>`
-    `<body>`
-        `<div id='msgBox'>Nothing sent yet!</div>`
-        `<input type="text" id="outMsg">`
-        `<button type="button" onclick="send()">Send</button>`
-    `</body>`
-`</html>`
+            function send()
+            {
+                ws.send(document.getElementById('outMsg').value);
+            }
+        </script>
+    </head>
+    <body>
+        <div id='msgBox'>Nothing sent yet!</div>
+        <input type="text" id="outMsg">
+        <button type="button" onclick="send()">Send</button>
+    </body>
+</html>
+```
