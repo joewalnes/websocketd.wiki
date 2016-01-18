@@ -1,17 +1,18 @@
 ***This example is work in progress, do not use it yet*** 
+(I (Roboticus) needed this, so I tweaked it a little.)
 
 example.cpp
 ```
 #include <stdio.h>
-#include<iostream>
-#include<string>
-#include<thread>
-#include<mutex>
+#include <iostream>
+#include <string>
+#include <thread>
+#include <mutex>
 
 using namespace std;
 
 mutex m;
-string msg = "";
+string *msg;
 
 void in()
 {
@@ -20,7 +21,8 @@ void in()
 		for (string line; getline(cin, line);)
 		{
 		    m.lock();
-		    msg = line;
+		    msg = new string("RCVD: ");
+                    *msg += line;
 		    m.unlock();
 		}
 	}
@@ -31,10 +33,11 @@ void out()
     while(true)
     {
         m.lock();
-        if(msg == "")
-            cout << "You have not sent me a message!" << endl;
-        else
+        if (*msg)
+        {
             cout << "You sent me: " << msg << endl;
+            msg = 0;
+        }
         m.unlock();
         usleep(1000000);
     }
@@ -60,6 +63,11 @@ Compile with:
 g++ -pthread -std=c++0x example.cpp -o example
 ```
 
+On MacOSX, Roboticus used:
+```
+clang -pthread -std=c++0x example.cpp -o example -lstdc++
+```
+
 Run with:
 ```
 ./websocketd -port=8080 ./example
@@ -70,12 +78,13 @@ Interact via the following webpage:
 <!DOCTYPE html>
 <html>
     <head>
-        <title> </title>
+        <title>Simple C++ I/O Example</title>
         <script>
-            var ws = new WebSocket('ws://192.168.1.147:9090/');
+            var ws = new WebSocket('ws://127.0.0.1:8080/');
 
             ws.onmessage = function(event) {
                 document.getElementById('msgBox').innerHTML = event.data;
+                document.getElementById('outMsg').value='';
             }
             
             function send()
