@@ -8,6 +8,8 @@ Not the developer, but it should be absolutely minimal, once the connection is e
 
 How can I send multiple-line messages?
 -------------------------------------------
+You can use escape codes.  Since you'll most likely be sending from Javascript, you can either wrap your output with `JSON.stringify("first line\nsecond line")` or `escape("first line\nsecond line")`.  In your application code, you'll need to `JSON.parse(msg)` or `unescape(msg)` respectively upon receiving a message.
+
 How are my programs killed after a disconnect?
 -------------------------------------------
 I've tried catching HUP, TERM and INT, and none of them seem to be sent to my program when I disconnect teh websocket. But I have to do some clean-up before exiting, so what can I do?
