@@ -2,7 +2,7 @@
 (I (Roboticus) needed this, so I tweaked it a little.)
 
 example.cpp
-```
+```cpp
 #include <stdio.h>
 #include <iostream>
 #include <string>
@@ -59,22 +59,22 @@ int main() {
 ```
 
 Compile with:
-```
+```sh
 g++ -pthread -std=c++0x example.cpp -o example
 ```
 
 On MacOSX, Roboticus used:
-```
+```sh
 clang -pthread -std=c++0x example.cpp -o example -lstdc++
 ```
 
 Run with:
-```
+```sh
 ./websocketd -port=8080 ./example
 ```
 
 Interact via the following webpage:
-```
+```html
 <!DOCTYPE html>
 <html>
     <head>
