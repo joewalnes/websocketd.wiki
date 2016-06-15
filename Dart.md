@@ -16,6 +16,6 @@ main() {
 
 You can use it with:
 
-```bash
+```
 websocketd dart echo.dart
 ```
