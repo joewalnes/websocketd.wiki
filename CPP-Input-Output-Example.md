@@ -22,7 +22,7 @@ void in()
 		{
 		    m.lock();
 		    msg = new string("RCVD: ");
-                    *msg += line;
+		    *msg += line;
 		    m.unlock();
 		}
 	}
