@@ -33,9 +33,9 @@ void out()
     while(true)
     {
         m.lock();
-        if (*msg)
+        if (msg)
         {
-            cout << "You sent me: " << msg << endl;
+            cout << "You sent me: " << *msg << endl;
             msg = 0;
         }
         m.unlock();
