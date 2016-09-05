@@ -48,11 +48,11 @@ int main() {
     setbuf(stdout, NULL);
     setbuf(stdin, NULL);
 
-	thread inThread(in);
-	thread outThread(out);
+    thread inThread(in);
+    thread outThread(out);
 
-	inThread.join();
-	outThread.join();
+    inThread.join();
+    outThread.join();
 
     return 0;
 }
