@@ -71,7 +71,7 @@ clang -pthread -std=c++0x example.cpp -o example -lstdc++
 
 Run with:
 ```sh
-./websocketd -port=8080 ./example
+./websocketd -port=8080 --staticdir=. ./example
 ```
 
 Interact via the following webpage:
