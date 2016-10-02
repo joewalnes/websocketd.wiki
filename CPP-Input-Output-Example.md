@@ -1,3 +1,5 @@
+### C++0x
+
 ***This example is work in progress, do not use it yet*** 
 (I (Roboticus) needed this, so I tweaked it a little.)
 
@@ -73,6 +75,61 @@ Run with:
 ```sh
 ./websocketd -port=8080 --staticdir=. ./example
 ```
+
+### C++11
+
+```cpp
+#include <iostream>
+#include <mutex>
+#include <string>
+#include <thread>
+
+std::mutex msg_mutex;
+std::string msg;
+
+void read()
+{
+  while (true) {
+    std::string sin;
+    std::cin >> sin;
+    std::lock_guard<std::mutex> lock{msg_mutex};
+    msg = sin;
+  }
+}
+
+void write()
+{
+  while (true) {
+    std::lock_guard<std::mutex> lock{msg_mutex};
+    if (msg.length() > 0) {
+      std::cout << msg << std::endl;
+      msg.clear();
+    }
+  }
+}
+
+int main()
+{
+  std::thread reader(read);
+  std::thread writer(write);
+
+  reader.join();
+  writer.join();
+  return 0;
+}
+```
+
+Compile with:
+```shell
+clang++ -std=c++11 -pthread -o example example.cpp
+```
+
+Run with:
+```shell
+./websocketd --port=8080 ./example
+```
+
+### Interaction
 
 Interact via the following webpage:
 ```html
