@@ -19,6 +19,7 @@
 **Advanced: Internals**
 * [[Working on the code]]
 * [[Embedding in Go apps]]
+* [[Websocketd behind Nginx]]
 
 ***
 Spanish Websocket Wiki
@@ -44,3 +45,4 @@ Spanish Websocket Wiki
 **Avanzado**
 * [[Trabajando en el código]]
 * [[Embebiendo en apps Go]]
+* [[websocketd con Nginx]]
