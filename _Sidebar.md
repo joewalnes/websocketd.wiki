@@ -21,6 +21,7 @@
 * [[Working on the code]]
 * [[Embedding in Go apps]]
 * [[Websocketd behind Nginx]]
+* [[Websocketd behind Apache (2.4.x)]]
 
 ***
 Spanish Websocket Wiki
