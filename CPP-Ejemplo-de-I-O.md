@@ -2,7 +2,8 @@
 *** Here is a good example of threading written in c++. You are welcome to use this code, but keep the first comment ;)
 
 To compile should compile using 
-# g++ -lpthread main.cpp
+
+g++ -lpthread main.cpp
 
 main.cpp
 ```cpp
