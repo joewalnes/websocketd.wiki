@@ -1,7 +1,7 @@
 ### C++ & Pthreads 
 *** Here is a good example of threading written in c++. You are welcome to use this code, but keep the first comment ;)
 
-To compile should compile using 
+To compile::
 
 g++ -lpthread main.cpp
 
