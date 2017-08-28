@@ -2,10 +2,24 @@ In order to run applications over a WebSocket written in PHP you'll need to be u
 To find out what PHP version your command line interface defaults to use 
 `php -v`
 
-If your compiler defaulted to something like PHP-fastcgi, ect. you'll need to find in on your system.
-In my particular build I .... have to head to class, finish this later
+If your compiler defaulted to something like PHP-fastcgi, ect. you'll need to find the path to the CLI in your system.
 
-websocketd --port=8080 --devconsole /home/urs/public_html/Socket.php
+
+In my particular build, I had to add `#!/usr/local/bin/php` in a shebang at the top of my script. 
+This allows you to not use the 
+`# websocketd --port=8080 Socket.php` rather than
+`# websocketd --port=8080 php Socket.php` 
+
+This is a simple echo server as well as a fifo named pipe implementation. 
+If user A sends a message to user B I can look up what FIFO may be present if user B is online.
+I store IP addresses in the database so I'll link that with the user id. Then store the file as 
+```php 
+$fifo = $_SESSION['user_id'] .'.fifo' 
+```
+if the `file_exist()` you can send the messages directly after posting to the database (successfully) to the fifo in a json array (or however you choose to implement).
+
+Happy programming 
+- Richard Miles
 
 Socket.php
 ```php
@@ -94,4 +108,3 @@ fwrite($fifo, $data, 1024);
 
 echo "Done \n\n";
 ```
-
