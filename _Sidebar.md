@@ -11,6 +11,7 @@
 
 **Language specific**
 * [[Perl]]
+* [[PHP]]
 * [[Bash]]
 * [[Node.js]]
 * [[CPP Input Output Example]]
