@@ -179,7 +179,7 @@ Im using JQuery here cause Firefox can't interpret javascript onmessage replies 
 ## Starting websocketd
 Run `websocketd` through command line
 ```bash
-$ ./websocketd --port=8080 ./wsmanager.sh
+$ ./websocketd --port=8080 --staticdir=. ./wsmanager.sh
 ```
 
 ## Testing
