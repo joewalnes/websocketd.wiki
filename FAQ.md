@@ -12,7 +12,7 @@ You can use escape codes.  Since you'll most likely be sending from Javascript, 
 
 How are my programs killed after a disconnect?
 -------------------------------------------
-I've tried catching HUP, TERM and INT, and none of them seem to be sent to my program when I disconnect teh websocket. But I have to do some clean-up before exiting, so what can I do?
+I've tried catching HUP, TERM and INT, and none of them seem to be sent to my program when I disconnect the websocket. But I have to do some clean-up before exiting, so what can I do?
 - The answer was simpler than I thought: websocketd simply closes STDIN, so the while (<STDIN>) loop ends, and the program simply exits.
 
 What happens when the browser has network issues, and a 'dirty' disconnect happens
