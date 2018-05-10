@@ -17,7 +17,7 @@
 * [[CPP Input Output Example]]
 * [[Dart]]
 * [[C99 Example]]
-[[Python]]
+* [[Python]]
 
 **Advanced: Internals**
 * [[Working on the code]]
