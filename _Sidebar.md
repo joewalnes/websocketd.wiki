@@ -8,7 +8,7 @@
 * [[Command line options]]
 * [[Environment variables]]
 * [[FAQ]]
-* [[FLOW]]
+* [[Program Flow]]
 
 **Language specific**
 * [[Perl]]
