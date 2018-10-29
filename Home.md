@@ -6,7 +6,8 @@
 * [[Developer console]]
 
 ## Less common things
-* [[Run a CGI script]]
+* [[Run a CGI script or host static HTML]]
+
 
 # The Websocketd Wiki (Spanish)
 
