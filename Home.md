@@ -5,6 +5,9 @@
 * [[Ten minute tutorial]]
 * [[Developer console]]
 
+## Less common things
+* [[Run a CGI script]]
+
 # The Websocketd Wiki (Spanish)
 
 * [[Descargar e instalar]]
