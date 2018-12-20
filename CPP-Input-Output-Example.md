@@ -1,5 +1,5 @@
 ### C++ & Pthreads 
-*** Here is a good example of threading written in c++. You are welcome to use this code, but keep the first comment ;)
+*** Here is a good example of threading written in c++. You are welcome to use this code ;)
 
 To compile::
 
@@ -61,6 +61,8 @@ int main()
 {
     int i, tids[3] = {0, 1, 2};
     pthread_t threads[3];
+
+    setbuf(stdout,NULL);
 
     pthread_cond_init(&c, NULL);
 
