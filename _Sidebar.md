@@ -19,6 +19,7 @@
 * [[Dart]]
 * [[C99 Example]]
 * [[Python]]
+* [[Ruby]]
 
 **Advanced: Internals**
 * [[Working on the code]]
