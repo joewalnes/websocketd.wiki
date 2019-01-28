@@ -20,9 +20,8 @@ will start websocketd in a way that it would serve websocket counter at http://l
 All other websocketd options are compatible with `--cgidir` and `--staticdir` except `--devconsole`. Note that index.html is not discoverable by default and you would need to use some special HTTP frontend to do so.
 
 
-You also could use *single websocket script* to map all URLs that not answerable by CGI or STATIC dir.
+You also could use a *single websocket script* to map all URLs that not answerable by CGI or STATIC dir.
 
 ```... --staticdir=docs --cgidir=cgi ws/count.py``` would do that for you.
 
 Currently you could not use `--dir` and "catchall" script.
-
