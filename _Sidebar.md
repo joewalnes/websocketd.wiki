@@ -20,6 +20,7 @@
 * [[C99 Example]]
 * [[Python]]
 * [[Ruby]]
+* [[Rust]]
 
 **Advanced: Internals**
 * [[Working on the code]]
