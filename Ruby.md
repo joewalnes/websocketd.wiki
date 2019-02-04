@@ -31,4 +31,6 @@ $ chmod +x ./echo.rb
 
 # Step 2: Run it!
 
+```bash
 ./websocketd  --port=8080 ./echo.rb
+```
