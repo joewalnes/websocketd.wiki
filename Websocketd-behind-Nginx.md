@@ -251,9 +251,9 @@ var ws = new WebSocket('wss://domainssl.com/socket3/XX.sh');
 
 **Websocket-endpoints commands in domainssl.com** 
 ```
-websocketd --address=localhost --port 445 xx.sh
-websocketd --address=10.0.0.30 --port 445 xx.sh
-websocketd --address=10.0.0.31 --port 445 xx.sh
+websocketd --address=localhost --port 4445 xx.sh
+websocketd --address=10.0.0.30 --port 4445 xx.sh
+websocketd --address=10.0.0.31 --port 4445 xx.sh
 ```
 
 **Nginx Configuration in domainssl.com**.
