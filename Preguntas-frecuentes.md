@@ -18,6 +18,3 @@ Qué sucede cuando hay una desconexión del cliente (desconexión "sucia").
 -------------------------------------------
 He conectado a una aplicación WebSocket y posteriormente puse mi teléfono en modo avión. El navegador detectó la falta de conectividad, pero el programa del servidor perduraba. En el momento de escribir este párrafo el timeout fue de 17 minutos.
 
-Mensajes públicos y privados.
--------------------------------------------
-Tengo una aplicación PHP. ¿Cómo envío un mensaje abierto a todos los usuarios en línea? ¿Y cómo envío un mensaje privado a un solo usuario?
