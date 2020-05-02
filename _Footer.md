@@ -1,1 +1,0 @@
-The websocketd user guide is a publicly editable wiki. Please contribute!
