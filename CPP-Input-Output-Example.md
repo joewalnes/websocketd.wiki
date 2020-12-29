@@ -5,9 +5,10 @@ To compile::
 
 g++ -lpthread main.cpp
 
+Richard Miles
+
 main.cpp
 ```cpp
--- lil'Richard
 #include <iostream>
 #include <stdio.h>
 
