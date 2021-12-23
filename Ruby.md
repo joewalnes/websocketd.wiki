@@ -3,7 +3,7 @@
 Type `which ruby` into the console. Replace the first line of the app below with that path (don't delete the shebang, though (`#!`)
 
 ```ruby
-#!/Users/me/.rvm/rubies/ruby-2.1.2/bin/ruby
+#!/usr/bin/env ruby
 # SIMPLE RUBY ECHO SERVER EXAMPLE
 def say(msg)
   STDOUT.puts msg
