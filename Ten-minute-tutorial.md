@@ -69,7 +69,7 @@ The parameters we supplied are:
 
     --port=8080    Port to listen on.
     --staticdir=.  Allow websocketd to serve count.html as a static file
-    ./count.sh     The program to run when a WebSocket connection is establish.
+    ./count.sh     The program to run when a WebSocket connection is established.
 
 There is now a WebSocket end point, available at `ws://localhost:8080/`.
 
