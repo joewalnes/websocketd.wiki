@@ -21,46 +21,70 @@ if the `file_exist()` you can send the messages directly after posting to the da
 Happy programming 
 - Richard Miles
 
+This example will echo a message sent from a WS client back to the WS client, and will also broadcast the same message to any other connected WS client.
+
 Socket.php
 ```php
 #!/usr/local/bin/php
-<?php declare(ticks = 1);
+<?php
 
 # https://www.leaseweb.com/labs/2013/08/catching-signals-in-php-scripts/
-pcntl_signal(SIGTERM, 'signalHandler'); // Termination ('kill' was called')
-pcntl_signal(SIGHUP, 'signalHandler');  // Terminal log-out
-pcntl_signal(SIGINT, 'signalHandler');  // Interrupted ( Ctrl-C is pressed)
+pcntl_async_signals(true);
+pcntl_signal(SIGINT, 'signalHandler');  // Interrupted ( Ctrl-C is pressed, or `kill -SIGINT <pid>` occurred)
 
-$fifoPath = __DIR__ . '/1.fifo';
+$FIFODIR=__DIR__;
+
+$unique_id = $_SERVER['UNIQUE_ID'];
+$fifoPath = $FIFODIR . '/' . $unique_id . '.fifo';
 
 print $fifoPath;
 
-if (!file_exists( $fifoPath )) posix_mkfifo( $fifoPath, 0600 );
+if (!file_exists( $fifoPath )) shell_exec("mkfifo " . $fifoPath);
 
 if (pcntl_fork() == 0)
-{   // child
+{   // child - create writer on fifo
     $file = fopen($fifoPath,"w");
     sleep(1);
     exit(0);
 } else {
-    $fifoFile = fopen( $fifoPath, 'r' );
+    $fifoFile = fopen( $fifoPath, 'r' );  // the writer above allows this fopen to unblock.
+    stream_set_blocking($fifoFile, false); // when using stream_select to block, all handles should be set to non blocking.
 }
 $stdin = fopen('php://stdin', 'r');
 
-echo "COMMUNICATION STARTED\n PID :: " . getmypid() . "\n\n";
+echo "COMMUNICATION STARTED\n ID :: " . $unique_id . "\n\n";
 
-while(true) {
-    sleep( 1 );
+$running = true;
+while($running) {
+    // build up $readers array for every stream_select call since stream_select will remove any unchanged fd's from the lists.
     $readers = array($fifoFile, $stdin);
-    if (($stream = stream_select( $readers, $writers, $except, 0, 15 )) === false) {
+    if (($stream = stream_select( $readers, $writers, $except, 1)) === false) {
         print "A stream error occurred\n";
         break;
     } else {
         foreach ($readers as $input => $fd) {
             if ($fd == $stdin) {
-                $line = fgets($stdin); // I think were going to make this a search function
+                $line = fgets($stdin);
+                if ($line === false) {
+                  // EOF
+                  $running = false;
+                  break;
+                }
                 // TODO - search in app
                 print "You sent :: $line \n";
+
+                // send message to all other connected WS clients
+                if ($dh = opendir($FIFODIR)) {
+                    while (($file = readdir($dh)) !== false) {
+                        if (substr($file, -5) == '.fifo') {
+                            $handle = fopen($FIFODIR . '/' . $file, "w");
+                            fwrite($handle, $unique_id . ' says ');
+                            fwrite($handle, $line);
+                            fclose($handle);
+                        }
+                    }
+                    closedir($dh);
+                }
             } elseif ($fd == $fifoFile) {
                 $data = fread( $fifoFile, $bytes = 124 );
                 if (!empty( $data )) print "App Sent :: " . $data . "\n";
@@ -69,42 +93,21 @@ while(true) {
     }
 }
 
-function signalHandler($signal) {
+@fclose($stdin);
+@fclose($fifoFile);
+
+@unlink($fifoPath);
+
+// clients will not see this when they initiate the disconnect.
+print "Safe Exit \n\n";
+
+exit(0);
+
+function signalHandler($signal)
+{
     print "Signal :: $signal\n";
-    global $fifoPath, $fp;
-    @fclose($fp);
-    @unlink($fifoPath);
-    print "Safe Exit \n\n";
-    exit(1);
+    global $running;
+    $running = false;
+    // stream_select becomes unblocked after this signalHandler runs
 }
-```
-
-Application Communication
-(think event handling)
-
-communication.php
-```php
-#!/usr/local/bin/php
-<?php
-/**
- * Created by IntelliJ IDEA.
- * User: Miles
- * Date: 8/27/17
- * Time: 10:00 PM
- */
-
-$fifoPath = __DIR__ . '/1.fifo';
-
-if (!file_exists($fifoPath)) {
-    print "User not active \n\n";
-    exit(0);
-}
-
-$fifo = fopen( $fifoPath, 'w' );
-
-$data = "Richard Miles \n";
-fwrite($fifo, $data, 1024);
-
-
-echo "Done \n\n";
 ```
