@@ -1,6 +1,6 @@
 ## Installation instructions:
 
- 1. [download](https://yip.su/2yba64) the platform specific archive
+ 1. download the platform specific archive from [websocketd releases page](https://github.com/joewalnes/websocketd/releases)
  1. extract files to folder of your choice or extract executable only
  1. add the location of websocketd to your PATH variable
 
